@@ -2,14 +2,15 @@
 
 # 📷 OpenCV Commands
 
-### 🚀 A Beginner-Friendly Collection of Essential OpenCV Commands in Python
+### 🚀 Learn OpenCV Fundamentals with Modern Python Development Using UV
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Python](https://img.shields.io/badge/Python-3.12+-blue?style=for-the-badge&logo=python)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv)
+![UV](https://img.shields.io/badge/UV-Package%20Manager-6A5ACD?style=for-the-badge)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter)
 
-*A practical repository containing commonly used OpenCV commands and examples for learning image processing and computer vision.*
+*A beginner-friendly collection of essential OpenCV commands and practical examples built with a modern Python workflow using the UV package manager.*
 
 </div>
 
@@ -17,79 +18,93 @@
 
 # 📖 Project Overview
 
-This repository is designed as a **learning resource** for anyone starting with **OpenCV (Open Source Computer Vision Library)** in Python.
+This repository is a hands-on guide to learning the fundamentals of **OpenCV (Open Source Computer Vision Library)** using Python.
 
-It demonstrates the most commonly used OpenCV functions through practical examples, helping beginners understand image manipulation, video processing, drawing operations, color transformations, and other fundamental computer vision techniques.
+It contains practical examples demonstrating the most commonly used OpenCV commands for image processing, video processing, drawing, transformations, and basic computer vision tasks.
 
-Whether you're new to OpenCV or looking for a quick command reference, this repository provides a structured starting point.
+The project is managed using the **UV Package Manager**, providing a fast, reproducible, and modern Python development workflow.
 
 ---
 
 # 🎯 Objectives
 
-- Learn the fundamentals of OpenCV.
-- Practice commonly used OpenCV commands.
-- Understand image and video processing.
+- Learn the basics of OpenCV.
+- Understand commonly used OpenCV functions.
+- Practice image and video processing.
 - Build a foundation for Computer Vision projects.
-- Create a reusable reference for future development.
+- Learn modern Python dependency management using UV.
 
 ---
 
 # ✨ Features
 
-- 📂 Read and save images
-- 🖥 Display images
-- 🎥 Video processing
-- 📷 Webcam capture
-- ✂ Image cropping
-- 📐 Image resizing
-- 🔄 Image rotation
-- 🔁 Image flipping
-- 🌈 Color space conversion
-- ⚫ Grayscale conversion
-- 🖌 Drawing shapes
-- 📝 Adding text to images
-- 📏 Edge detection
-- 🎭 Image masking
-- 🧮 Basic image manipulation
-- ⌨ Keyboard interaction
-- 📸 Frame capture
+- 📂 Read Images
+- 💾 Save Images
+- 🖥 Display Images
+- 🎥 Read Videos
+- 📷 Webcam Capture
+- ✂ Crop Images
+- 📐 Resize Images
+- 🔄 Rotate Images
+- 🔁 Flip Images
+- 🌈 Convert Color Spaces
+- ⚫ Convert to Grayscale
+- 🎨 Draw Shapes
+- 📝 Add Text to Images
+- 🔍 Edge Detection
+- 🎭 Image Masking
+- 🧮 Basic Image Manipulation
+- ⌨ Keyboard Events
+- 📸 Capture Frames
 
 ---
 
-# ⚙️ Technologies Used
+# ⚡ Why UV?
+
+This project uses the **UV Package Manager** for dependency and environment management.
+
+### Benefits of UV
+
+- ⚡ Extremely fast package installation
+- 📦 Automatic dependency locking
+- 🔒 Reproducible environments
+- 🐍 Python version management
+- 📄 `pyproject.toml` based workflow
+- 🚀 Modern replacement for pip + venv
+
+---
+
+# 🛠 Technologies Used
 
 | Technology | Purpose |
 |------------|---------|
-| Python | Programming Language |
-| OpenCV | Computer Vision Library |
-| NumPy | Numerical Computing |
-| Jupyter Notebook | Interactive Development |
+| 🐍 Python | Programming Language |
+| 📷 OpenCV | Computer Vision Library |
+| ⚡ UV | Package & Environment Management |
+| 🔢 NumPy | Numerical Computing |
+| 📒 Jupyter Notebook | Interactive Development |
 
 ---
 
 # 📚 Learning Workflow
 
 ```text
-Install OpenCV
+Install UV
       │
       ▼
-Read Images
+Clone Repository
       │
       ▼
-Display Images
+uv sync
       │
       ▼
-Image Processing
+Run Notebook
       │
       ▼
-Drawing & Annotation
+Learn OpenCV Commands
       │
       ▼
-Video Processing
-      │
-      ▼
-Computer Vision Basics
+Build Computer Vision Projects
 ```
 
 ---
@@ -99,99 +114,120 @@ Computer Vision Basics
 ```text
 OpenCV_Commands/
 │
-├── OpenCV_Commands.ipynb
+├── notebooks/
 ├── images/
 ├── videos/
-├── README.md
-└── requirements.txt
+├── pyproject.toml
+├── uv.lock
+├── .python-version
+└── README.md
 ```
 
 ---
 
 # 🚀 Getting Started
 
-### Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/Mr-Special/OpenCV_Commands.git
 ```
 
-### Navigate to the Project
+## Navigate to the Project
 
 ```bash
 cd OpenCV_Commands
 ```
 
-### Install Dependencies
+## Install Dependencies
 
 ```bash
-pip install opencv-python numpy jupyter
+uv sync
 ```
 
-### Launch Jupyter Notebook
+UV will automatically:
+
+- Create the virtual environment
+- Install all required packages
+- Match the versions specified in `uv.lock`
+
+---
+
+## Run the Notebook
 
 ```bash
-jupyter notebook
+uv run jupyter notebook
 ```
 
-Open the notebook and run the cells sequentially to explore each OpenCV command.
+or
+
+```bash
+uv run jupyter lab
+```
 
 ---
 
 # 📦 Requirements
 
-- Python 3.x
+- Python 3.12+
+- UV Package Manager
 - OpenCV
 - NumPy
 - Jupyter Notebook
 
-Install all dependencies:
+Install UV if you haven't already:
 
 ```bash
-pip install opencv-python numpy jupyter
+pip install uv
+```
+
+or
+
+```bash
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
 ---
 
 # 🚀 Future Enhancements
 
-This repository can be expanded by adding more advanced Computer Vision topics, including:
+Future improvements may include:
 
 - Face Detection
 - Object Detection
 - Image Segmentation
-- Feature Detection (SIFT, SURF, ORB)
 - Contour Detection
-- Morphological Transformations
+- Morphological Operations
 - Template Matching
+- Feature Detection (SIFT, SURF, ORB)
 - Background Subtraction
 - Optical Flow
-- YOLO Integration
-- MediaPipe Projects
+- MediaPipe Integration
+- YOLO Object Detection
 - Deep Learning with OpenCV
 
 ---
 
 # 📚 Learning Outcomes
 
-After completing this repository, you will be able to:
+By completing this repository, you will be able to:
 
-- Understand the OpenCV workflow.
-- Read and manipulate images using Python.
-- Work with videos and webcams.
-- Perform basic image transformations.
-- Draw shapes and annotations.
-- Convert between color spaces.
-- Apply fundamental image processing techniques.
-- Build a solid foundation for advanced Computer Vision projects.
+- Understand OpenCV fundamentals.
+- Read, display, and manipulate images.
+- Process video streams and webcam input.
+- Perform image transformations.
+- Draw and annotate images.
+- Apply basic computer vision techniques.
+- Manage Python projects using the UV package manager.
+- Build a solid foundation for advanced Computer Vision applications.
 
 ---
 
 # 📌 Conclusion
 
-This repository provides a practical introduction to OpenCV by demonstrating essential commands and functions used in everyday Computer Vision applications.
+This repository serves as a practical reference for learning OpenCV while following modern Python development practices with the UV package manager.
 
-It serves as both a beginner-friendly learning resource and a quick reference for developers working with image and video processing in Python.
+It is intended for beginners, students, and developers who want to build a strong foundation in Computer Vision and create reproducible Python projects.
 
 ---
 
@@ -199,15 +235,15 @@ It serves as both a beginner-friendly learning resource and a quick reference fo
 
 Contributions are welcome!
 
-If you'd like to improve this repository:
+If you would like to improve this repository:
 
 1. Fork the repository.
-2. Create a new feature branch.
+2. Create a feature branch.
 3. Commit your changes.
 4. Push the branch.
 5. Open a Pull Request.
 
-Suggestions, improvements, and additional OpenCV examples are always appreciated.
+Suggestions, corrections, and additional OpenCV examples are always appreciated.
 
 ---
 
@@ -215,7 +251,7 @@ Suggestions, improvements, and additional OpenCV examples are always appreciated
 
 This project is licensed under the **MIT License**.
 
-Feel free to use, modify, and distribute this project according to the license terms.
+Feel free to use, modify, and distribute this project in accordance with the license.
 
 ---
 
@@ -225,7 +261,7 @@ Feel free to use, modify, and distribute this project according to the license t
 
 If you found this repository helpful, consider giving it a **⭐ Star** on GitHub.
 
-Your support helps others discover the project and motivates future improvements.
+Your support encourages future updates and helps others discover the project.
 
 ---
 
@@ -235,6 +271,6 @@ Your support helps others discover the project and motivates future improvements
 
 Machine Learning • Computer Vision • Python
 
-*"Learning Computer Vision one OpenCV command at a time."*
+*"Building Computer Vision skills through practical OpenCV examples."*
 
 </div>
